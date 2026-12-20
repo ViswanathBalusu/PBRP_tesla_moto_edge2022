@@ -1,0 +1,1075 @@
+{
+ "header": {
+  "version": 4,
+  "page": 4096,
+  "kernel": 1073741824,
+  "ramdisk": 1727004672,
+  "tags": 1204289536,
+  "dtb": 1204289536,
+  "cmdline": "bootopt=64S3,32N2,64N2 loglevel=4",
+  "bootconfig": 0
+ },
+ "dtb": "c37e923bf6805aacbae60dba11625c265f1e88271bc5d7842a55c6f84a0f4ebd",
+ "sections": [
+  [
+   1,
+   ""
+  ]
+ ],
+ "ramdisk_size": 26484065,
+ "content_size": 26742784,
+ "modules_dep": [
+  "/lib/modules/sec.ko:",
+  "/lib/modules/phy-mtk-tphy.ko:",
+  "/lib/modules/mtk-pmic-keys.ko:",
+  "/lib/modules/cache-parity.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-pmic-wrap.ko:",
+  "/lib/modules/mtk-smi.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/device-apc-common.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/aee_hangdet.ko: /lib/modules/mrdump.ko",
+  "/lib/modules/i2c-mt65xx.ko:",
+  "/lib/modules/mtk_battery_oc_throttling.ko:",
+  "/lib/modules/mdp_drv_mt6879.ko: /lib/modules/mtk-icc-core.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/rpmb-mtk.ko: /lib/modules/ufs-mediatek-mod.ko /lib/modules/mcDrvModule.ko /lib/modules/rpmb.ko /lib/modules/ufs-mediatek-dbg.ko /lib/modules/blocktag.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/leds-mtk.ko:",
+  "/lib/modules/rt5133-regulator.ko: /lib/modules/extdev_io_class.ko",
+  "/lib/modules/clk-mt6879.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtu3.ko:",
+  "/lib/modules/mmqos-common.ko: /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mmprofile.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/reset-ti-syscon.ko:",
+  "/lib/modules/spmi-mtk-pmif.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/moto_wlc_alg.ko: /lib/modules/mtk_charger_framework.ko /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/pinctrl-mtk-v2.ko:",
+  "/lib/modules/vcp_status.ko:",
+  "/lib/modules/wl2864c-regulator.ko:",
+  "/lib/modules/mtk_chg_type_det.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko",
+  "/lib/modules/isee.ko: /lib/modules/bootprof.ko",
+  "/lib/modules/mtk_iommu.ko: /lib/modules/iommu_secure.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/iommu_debug.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-socinfo.ko:",
+  "/lib/modules/mtk_pep20.ko: /lib/modules/mtk_charger_framework.ko /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-mminfra-debug.ko: /lib/modules/tinysys-scmi.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/monitor_hang.ko: /lib/modules/mrdump.ko",
+  "/lib/modules/pwm-mtk-disp.ko:",
+  "/lib/modules/dsi-panel-mot-dummy-vdo-60hz.ko: /lib/modules/mtk_panel_ext.ko",
+  "/lib/modules/mtk-mmc-dbg.ko: /lib/modules/blocktag.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-scpsys-bringup.ko:",
+  "/lib/modules/rtc-mt6685.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/clk-fmeter-mt6879.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/device-apc-mt6879.ko: /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-dvfsrc-helper.ko: /lib/modules/mtk_dramc.ko /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/fsa4480.ko:",
+  "/lib/modules/emi-mpu-hook-v1.ko: /lib/modules/emi-mpu-v2.ko /lib/modules/emi-mpu.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-mmc-autok.ko:",
+  "/lib/modules/mtk_tinysys_ipi.ko: /lib/modules/mtk_rpmsg_mbox.ko /lib/modules/mtk-mbox.ko",
+  "/lib/modules/mtk_dynamic_loading_throttling.ko: /lib/modules/mtk_low_battery_throttling.ko /lib/modules/pmic_lbat_service.ko",
+  "/lib/modules/mtk_dcm.ko:",
+  "/lib/modules/mt6315-regulator.ko:",
+  "/lib/modules/mtk-dvfsrc-regulator.ko: /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko",
+  "/lib/modules/clkbuf.ko:",
+  "/lib/modules/mtk-mbox-mailbox.ko:",
+  "/lib/modules/mtk-scpsys-mt6879.ko: /lib/modules/mtk-scpsys.ko",
+  "/lib/modules/industrialio-triggered-buffer.ko: /lib/modules/kfifo_buf.ko",
+  "/lib/modules/mt6375-adc.ko: /lib/modules/industrialio-triggered-buffer.ko /lib/modules/kfifo_buf.ko",
+  "/lib/modules/clk-mt6879-peri.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-kpd.ko:",
+  "/lib/modules/tui-common.ko:",
+  "/lib/modules/pinctrl-mtk-common-v2_debug.ko: /lib/modules/pinctrl-mtk-v2.ko",
+  "/lib/modules/mtk-mml-mt6879.ko: /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/mtk_sync.ko /lib/modules/mtk_slbc.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk_panel_ext.ko:",
+  "/lib/modules/extcon-mtk-usb.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko",
+  "/lib/modules/clk-chk-mt6879.ko: /lib/modules/clk-common.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/emi-slb.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/meta.ko: /lib/modules/bootprof.ko",
+  "/lib/modules/mmqos-mt6879.ko: /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mmprofile.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mmprofile.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/kfifo_buf.ko:",
+  "/lib/modules/mtk-spmi-pmic.ko: /lib/modules/regmap-spmi.ko",
+  "/lib/modules/emi.ko: /lib/modules/emi-mpu.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/clk-mt6879-vcodec.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/reboot-mode.ko:",
+  "/lib/modules/mtk-pm-domain-disable-unused.ko:",
+  "/lib/modules/mux_switch.ko:",
+  "/lib/modules/mtk-smi-dbg.ko: /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk_slbc.ko:",
+  "/lib/modules/mt6375-battery.ko: /lib/modules/pmic_lbat_service.ko /lib/modules/mtk_charger_framework.ko /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mt6368-regulator.ko:",
+  "/lib/modules/pd_dbg_info.ko:",
+  "/lib/modules/tinysys-scmi.ko:",
+  "/lib/modules/mtk_rpmsg_mbox.ko: /lib/modules/mtk-mbox.ko",
+  "/lib/modules/rpmb.ko:",
+  "/lib/modules/mtk-mbox.ko:",
+  "/lib/modules/mtk_pbm.ko: /lib/modules/mtk_mdpm.ko /lib/modules/mtk_dynamic_loading_throttling.ko /lib/modules/mtk_low_battery_throttling.ko /lib/modules/pmic_lbat_service.ko",
+  "/lib/modules/leds-mtk-disp.ko: /lib/modules/mediatek-drm.ko /lib/modules/mtk_disp_notify.ko /lib/modules/leds-mtk.ko /lib/modules/clkbuf.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/mtk_sync.ko /lib/modules/mtk_slbc.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk_panel_ext.ko /lib/modules/clk-common.ko /lib/modules/mtk-icc-core.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/iommu_debug.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk_charger_framework.ko: /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/moto_chg_tcmd.ko:",
+  "/lib/modules/mtk_wdt.ko:",
+  "/lib/modules/pidmap.ko: /lib/modules/mrdump.ko",
+  "/lib/modules/adapter_class.ko:",
+  "/lib/modules/mtk-spmi-pmic-adc.ko:",
+  "/lib/modules/syscon-reboot-mode.ko: /lib/modules/reboot-mode.ko",
+  "/lib/modules/pmic_lbat_service.ko:",
+  "/lib/modules/mtk_charger_algorithm_class.ko:",
+  "/lib/modules/mt6685-core.ko: /lib/modules/regmap-spmi.ko",
+  "/lib/modules/clk-mt6879-mdp.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/aee_aed.ko: /lib/modules/mrdump.ko",
+  "/lib/modules/teeperf.ko:",
+  "/lib/modules/spi-mt65xx.ko:",
+  "/lib/modules/mtk-uart-apdma.ko:",
+  "/lib/modules/mtk-cqdma.ko:",
+  "/lib/modules/extdev_io_class.ko:",
+  "/lib/modules/mtk_pep.ko: /lib/modules/mtk_charger_framework.ko /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/clk-mt6879-img.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/clk-mt6879-bus.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/log_store.ko:",
+  "/lib/modules/mt6375.ko:",
+  "/lib/modules/mediatek-drm.ko: /lib/modules/mtk_disp_notify.ko /lib/modules/leds-mtk.ko /lib/modules/clkbuf.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/mtk_sync.ko /lib/modules/mtk_slbc.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk_panel_ext.ko /lib/modules/clk-common.ko /lib/modules/mtk-icc-core.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/charger_class.ko:",
+  "/lib/modules/xhci-mtk-hcd.ko:",
+  "/lib/modules/phy-mtk-ufs.ko:",
+  "/lib/modules/tcpc_mt6375.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko",
+  "/lib/modules/regulator-vibrator.ko:",
+  "/lib/modules/mtk-icc-core.ko:",
+  "/lib/modules/cmdq-platform-mt6879.ko: /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/clk-disable-unused.ko:",
+  "/lib/modules/adsp.ko: /lib/modules/mtk_slbc.ko /lib/modules/mtk-mbox.ko /lib/modules/emi-mpu.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/nvmem_mtk-devinfo.ko:",
+  "/lib/modules/leds-mtk-pwm.ko: /lib/modules/mediatek-drm.ko /lib/modules/mtk_disp_notify.ko /lib/modules/leds-mtk.ko /lib/modules/clkbuf.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/mtk_sync.ko /lib/modules/mtk_slbc.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk_panel_ext.ko /lib/modules/clk-common.ko /lib/modules/mtk-icc-core.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/tcpc_class.ko: /lib/modules/pd_dbg_info.ko",
+  "/lib/modules/mtk-dvfsrc.ko: /lib/modules/mtk-scpsys.ko",
+  "/lib/modules/clk-common.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/ufs-mediatek-mod.ko: /lib/modules/mcDrvModule.ko /lib/modules/rpmb.ko /lib/modules/ufs-mediatek-dbg.ko /lib/modules/blocktag.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-scpsys.ko:",
+  "/lib/modules/ufs-mediatek-dbg.ko: /lib/modules/mrdump.ko",
+  "/lib/modules/dsi-panel-mot-tianma-nt37701a-655-fhdp-dphy-cmd-144hz.ko: /lib/modules/mtk_panel_ext.ko",
+  "/lib/modules/pinctrl-mt6879.ko: /lib/modules/pinctrl-mtk-v2.ko",
+  "/lib/modules/iommu_secure.ko:",
+  "/lib/modules/emi-mpu.ko: /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/zsmalloc.ko:",
+  "/lib/modules/sec-rng.ko:",
+  "/lib/modules/mtk_pd_adapter.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko /lib/modules/adapter_class.ko",
+  "/lib/modules/mt6375-charger.ko: /lib/modules/charger_class.ko",
+  "/lib/modules/clk-mt6879-adsp.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk_printk_ctrl.ko:",
+  "/lib/modules/bq25980_mmi.ko: /lib/modules/charger_class.ko",
+  "/lib/modules/cfg80211.ko:",
+  "/lib/modules/system_heap.ko:",
+  "/lib/modules/pd-chk-mt6879.ko: /lib/modules/clk-chk-mt6879.ko /lib/modules/clk-common.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk_pep40.ko: /lib/modules/mtk_charger_framework.ko /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/aee_rs.ko: /lib/modules/mediatek-drm.ko /lib/modules/mtk_disp_notify.ko /lib/modules/leds-mtk.ko /lib/modules/clkbuf.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/mtk_sync.ko /lib/modules/mtk_slbc.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk_panel_ext.ko /lib/modules/clk-common.ko /lib/modules/mtk-icc-core.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/usb_boost.ko: /lib/modules/mtu3.ko /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko",
+  "/lib/modules/mt6375-auxadc.ko:",
+  "/lib/modules/irq-dbg.ko:",
+  "/lib/modules/mtk-dvfsrc-devfreq.ko: /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko",
+  "/lib/modules/mtk_low_battery_throttling.ko: /lib/modules/pmic_lbat_service.ko",
+  "/lib/modules/8250_mtk.ko:",
+  "/lib/modules/mt6879_dcm.ko: /lib/modules/mtk_dcm.ko",
+  "/lib/modules/mkp.ko:",
+  "/lib/modules/mtk-vmm-spm.ko:",
+  "/lib/modules/mtk-mmc.ko: /lib/modules/rpmb-mtk.ko /lib/modules/ufs-mediatek-mod.ko /lib/modules/mcDrvModule.ko /lib/modules/rpmb.ko /lib/modules/ufs-mediatek-dbg.ko /lib/modules/mtk-mmc-dbg.ko /lib/modules/cqhci.ko /lib/modules/blocktag.ko /lib/modules/mtk-mmc-autok.ko /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk_disp_notify.ko:",
+  "/lib/modules/rt_pd_manager.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko /lib/modules/charger_class.ko",
+  "/lib/modules/mt6685-audclk.ko:",
+  "/lib/modules/mtk-cmdq-drv-ext.ko: /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/cqhci.ko: /lib/modules/blocktag.ko /lib/modules/mrdump.ko",
+  "/lib/modules/regmap-spmi.ko:",
+  "/lib/modules/clk-mt6879-mmsys.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/dbgtop-drm.ko:",
+  "/lib/modules/tcpci_late_sync.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko",
+  "/lib/modules/clk-mt6879-cam.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mcDrvModule.ko:",
+  "/lib/modules/mtk-mmdvfs.ko: /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mmprofile.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-mml.ko: /lib/modules/system_heap.ko /lib/modules/mtk_sync.ko /lib/modules/mtk_slbc.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/rt6160-regulator.ko:",
+  "/lib/modules/arm_dsu_pmu.ko:",
+  "/lib/modules/mtk_sync.ko:",
+  "/lib/modules/clk-bringup.ko:",
+  "/lib/modules/mtk_pd_charging.ko: /lib/modules/mtk_charger_framework.ko /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/bootprof.ko:",
+  "/lib/modules/emi-mpu-v2.ko: /lib/modules/emi-mpu.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk_dramc.ko:",
+  "/lib/modules/mtk-swpm-perf-arm-pmu.ko:",
+  "/lib/modules/mtk_pep50.ko: /lib/modules/mtk_charger_framework.ko /lib/modules/moto_chg_tcmd.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/charger_class.ko /lib/modules/monitor_hang.ko /lib/modules/adapter_class.ko /lib/modules/mrdump.ko",
+  "/lib/modules/dsi-panel-mot-tianma-nt37701a-655-fhdp-dphy-cmd-rode.ko: /lib/modules/mtk_panel_ext.ko",
+  "/lib/modules/mtk-emi.ko: /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko",
+  "/lib/modules/clk-mt6879-ccu.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mtk-mmdvfs-debug.ko:",
+  "/lib/modules/mrdump.ko:",
+  "/lib/modules/iommu_test.ko:",
+  "/lib/modules/ps5169.ko: /lib/modules/mux_switch.ko",
+  "/lib/modules/blocktag.ko: /lib/modules/mrdump.ko",
+  "/lib/modules/mediatek-cpufreq-hw.ko:",
+  "/lib/modules/load_track.ko:",
+  "/lib/modules/zram.ko: /lib/modules/zsmalloc.ko",
+  "/lib/modules/cmdq_helper_inf.ko: /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/device-apc-common.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/mtk-smi.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/vcp_status.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/mt6363-regulator.ko:",
+  "/lib/modules/clk-dbg-mt6879.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko /lib/modules/mrdump.ko",
+  "/lib/modules/fusb304.ko: /lib/modules/mux_switch.ko",
+  "/lib/modules/mtk_mm_heap.ko:",
+  "/lib/modules/uload_ind.ko: /lib/modules/load_track.ko",
+  "/lib/modules/mac80211.ko: /lib/modules/cfg80211.ko",
+  "/lib/modules/mtk_mdpm.ko:"
+ ],
+ "files": {
+  "first_stage_ramdisk/fstab.emmc": [
+   33188,
+   "2755d3efe0b3bc938233042c5c9dbe9655c8004f389854ff356dc83b5e27a90e"
+  ],
+  "first_stage_ramdisk/fstab.mt6879": [
+   33188,
+   "8de269d682aa8ab9602c641f19c7050839c2f27d75beeda22555b5c86ab83dcd"
+  ],
+  "first_stage_ramdisk/system/bin/e2fsck": [
+   33261,
+   "cb9849f497d4291693833637264e8c3f364dd185091b6ebf887b2f7f4f067992"
+  ],
+  "first_stage_ramdisk/system/bin/linker64": [
+   33261,
+   "d88810e59ffb7a733e3e2f480b2fa2b1d4a06c7a501d55e5cc52ba962e5e9140"
+  ],
+  "first_stage_ramdisk/system/bin/snapuserd": [
+   33261,
+   "fa84e42f60153c6c218cf6544dcf3d65608b7f20d82ff5f135493b61b54c9e33"
+  ],
+  "first_stage_ramdisk/system/lib64/ld-android.so": [
+   33188,
+   "3be279f8ebd077f25477f57ec0b6ded9e072e4cb6d0e5002ed2d2a233bfec843"
+  ],
+  "first_stage_ramdisk/system/lib64/libbase.so": [
+   33188,
+   "eac66ebc6d73d43958fea98f20c1bc227625d12be1467d42b9d426c350960269"
+  ],
+  "first_stage_ramdisk/system/lib64/libc++.so": [
+   33188,
+   "dc86df66b07c04bd3e89ca40fb983e492addbaf7fdf7a059e38fcf7a4b0f0b37"
+  ],
+  "first_stage_ramdisk/system/lib64/libc.so": [
+   33188,
+   "20283d3e11af6e332b97660838ee05074fbf1eca20df21aca1a5c25e1a4e989e"
+  ],
+  "first_stage_ramdisk/system/lib64/libdl.so": [
+   33188,
+   "54da50ed50ddc49efe1e8e0cabaf00a3c579bac906f11f523159fc19329da3ab"
+  ],
+  "first_stage_ramdisk/system/lib64/libext2_blkid.so": [
+   33188,
+   "93f46a7b023c97dd80fef726529813d4d890c3de4eb0fd9d607b1574c8c90489"
+  ],
+  "first_stage_ramdisk/system/lib64/libext2_com_err.so": [
+   33188,
+   "bfa72503e30c2ddb4db0cb6b9c9d4e318f95a29e83acdb240c49de3327915269"
+  ],
+  "first_stage_ramdisk/system/lib64/libext2_e2p.so": [
+   33188,
+   "357303b15c21d57719ea65dcad11bf7d951f93ec0ea5bc7512ae84d6e3dcd65e"
+  ],
+  "first_stage_ramdisk/system/lib64/libext2_quota.so": [
+   33188,
+   "252fd6845aef381d758ecb6300c7ee1e961e5ab6d12270c74b0a025af82c020d"
+  ],
+  "first_stage_ramdisk/system/lib64/libext2_uuid.so": [
+   33188,
+   "3eaeb0469ade7cd1bd6578542eaae6418d41c3a4af59595fe88e0d2ce921e0b5"
+  ],
+  "first_stage_ramdisk/system/lib64/libext2fs.so": [
+   33188,
+   "942674f60c8bb01296987b27704159adc7fb32d3607b786e675d25bfb6f03b31"
+  ],
+  "first_stage_ramdisk/system/lib64/liblog.so": [
+   33188,
+   "20415fa093037d50d9235a35037e1295a47b1aaa4b802c3c416df2f8eda73e24"
+  ],
+  "first_stage_ramdisk/system/lib64/libm.so": [
+   33188,
+   "c035913d24c44f3c25882c4c680dcbddd159bf82e599f61feb46ccb5e348040b"
+  ],
+  "first_stage_ramdisk/system/lib64/libsparse.so": [
+   33188,
+   "ed0b5ab0346e746af95cbeb275252d8c254c305c8efca5c1263525a20a7acfea"
+  ],
+  "first_stage_ramdisk/system/lib64/libz.so": [
+   33188,
+   "b4e0dc371d2aac9fc6f93cd3da2041c9c2715e29fa9528433ec903e3f35b75d1"
+  ],
+  "lib/modules/8250_mtk.ko": [
+   33188,
+   "32c32445b3c51d5bd555d7e1f258632b00cf8bcdae898736c68d27e40bc6062f"
+  ],
+  "lib/modules/adapter_class.ko": [
+   33188,
+   "320d087c6da7287e4286556326ee3ab980c5160e2bafa83261f69994d8cf38e2"
+  ],
+  "lib/modules/adsp.ko": [
+   33188,
+   "a95015995b24a29b0ce18e5abc84966a9821863a1359bbd89001d2cc1aea0e22"
+  ],
+  "lib/modules/aee_aed.ko": [
+   33188,
+   "97bdb79ad96837de0d91eba46a9cbd5f6d0ec77c8cae735ed0e96899e11e7a33"
+  ],
+  "lib/modules/aee_hangdet.ko": [
+   33188,
+   "e05d325b80d11997c521318b434928cfec7442ac666f118fba907000b3daa0e2"
+  ],
+  "lib/modules/aee_rs.ko": [
+   33188,
+   "c63a4db2dd3cb9035384f5c5b8449340b514031a5f4384e29b1f2bbdc5037060"
+  ],
+  "lib/modules/arm_dsu_pmu.ko": [
+   33188,
+   "67203430510b2aec892762a39e7159db5795fdc7bfa4566e08bc734d60f9705f"
+  ],
+  "lib/modules/blocktag.ko": [
+   33188,
+   "758087c084177598c76f675060ed9643dd9c83e9ac042c852b85c8fb5d95627c"
+  ],
+  "lib/modules/bootprof.ko": [
+   33188,
+   "23b63bc8d3b803208c987758dba33b44357466ad8e2c48640297f84e160c3c06"
+  ],
+  "lib/modules/bq25980_mmi.ko": [
+   33188,
+   "c42d5af574e1a4c4f1c57744db24188102cf3dd4450a9cbf0ed427599c9ff9f9"
+  ],
+  "lib/modules/cache-parity.ko": [
+   33188,
+   "15c70ae9a2d24b644aff9b37aa60c3725e3440f39c5611de4f90746ad1645d3f"
+  ],
+  "lib/modules/cfg80211.ko": [
+   33188,
+   "e4f323d2fa82d19d251a976ffba693e325c5cf9ef73d1263f893fd2ae6f7d4ad"
+  ],
+  "lib/modules/charger_class.ko": [
+   33188,
+   "2d880608553707229b489461ebbe5e694c106a4249b62adce1b15ecbd53abd7c"
+  ],
+  "lib/modules/clk-bringup.ko": [
+   33188,
+   "58e44aafca1af7b2c528134d5b920df2ef08aeb03fa784377b6ed4e634b3ddd2"
+  ],
+  "lib/modules/clk-chk-mt6879.ko": [
+   33188,
+   "d9aec0ee8db43f11c0208c154030e30656f6d6d57be28929682e147c79a17bb9"
+  ],
+  "lib/modules/clk-common.ko": [
+   33188,
+   "85819e79cba5af047b4e839fd40c1bdea484bd71235b8ed7c2bf8ebce862730d"
+  ],
+  "lib/modules/clk-dbg-mt6879.ko": [
+   33188,
+   "e6633dcbd04afd77bc4f530fef2500d247666636a8f7f5dbbb173bc28917cda6"
+  ],
+  "lib/modules/clk-disable-unused.ko": [
+   33188,
+   "8410897ead25fdbb8f22fd4007cea2237146c38325b940151e5808ab264cacfa"
+  ],
+  "lib/modules/clk-fmeter-mt6879.ko": [
+   33188,
+   "36d967197c453c5c4b73b74ddb0db789406b4d8392120b46ed7928b268cf9419"
+  ],
+  "lib/modules/clk-mt6879-adsp.ko": [
+   33188,
+   "1bb3cf19a246423750e019e39365aa0413e830d59efd148deaaeb9fcf31a22dd"
+  ],
+  "lib/modules/clk-mt6879-bus.ko": [
+   33188,
+   "9a65a1ecd8b1f82e03bb38a983af23c0ea921e492a841c1c0326ca37b93087d4"
+  ],
+  "lib/modules/clk-mt6879-cam.ko": [
+   33188,
+   "ef342c9f27a90eae72147007e1d4bc12db1cc9b2a47193cf660b495215a353ff"
+  ],
+  "lib/modules/clk-mt6879-ccu.ko": [
+   33188,
+   "f9fd0a0202802de1129cc1d4da4ff2a4a8d0a5bf03c3e3fc5e61c1c5c6e396d8"
+  ],
+  "lib/modules/clk-mt6879-img.ko": [
+   33188,
+   "7aac07f370653ddf6fbfddffecdecadd4f1b8cd8794ad7e2841810f806647522"
+  ],
+  "lib/modules/clk-mt6879-mdp.ko": [
+   33188,
+   "7596c08110e7c536ebf1d2f70ad0c70ffddf30946e0c3b32b2508b25e2b0b618"
+  ],
+  "lib/modules/clk-mt6879-mmsys.ko": [
+   33188,
+   "db5fd2acab2c438ef80fa9fa0543db6e10a6e3048e27ba1701b75e9ec5f00945"
+  ],
+  "lib/modules/clk-mt6879-peri.ko": [
+   33188,
+   "7367f4b7f9302a12177d7a0f4b41d7aa64f8ba9182a172c9195afe91581ebe88"
+  ],
+  "lib/modules/clk-mt6879-vcodec.ko": [
+   33188,
+   "21bb4519cecf46c8f4cb3a7a0deabecf04261fbf109e469169b4b5be97a9d154"
+  ],
+  "lib/modules/clk-mt6879.ko": [
+   33188,
+   "eb83c5321766ca9f664bbb1df2337b2e66b3694072b3fc868465019347b5cdf2"
+  ],
+  "lib/modules/clkbuf.ko": [
+   33188,
+   "c701cf6c07ec56b06024e894c2126f8f722806bafae4ffe55288e60846e9aa03"
+  ],
+  "lib/modules/cmdq-platform-mt6879.ko": [
+   33188,
+   "201145bc40fe60b5ee053917563b0365752a9f0fa6990db5cf016fdc68ec7e94"
+  ],
+  "lib/modules/cmdq_helper_inf.ko": [
+   33188,
+   "4e9e61ae3a3f746a9876809236a975e0bddcbb3df4b339cc202b940771b99bf7"
+  ],
+  "lib/modules/cqhci.ko": [
+   33188,
+   "1e8d93ab7a0cfc4f8445bf293908524b02bcaaaa4f1457b7779e63b3ff0e7427"
+  ],
+  "lib/modules/dbgtop-drm.ko": [
+   33188,
+   "66a673ed48a64be26b350cc1b259868c1155220598828f3e18304e839b0870d1"
+  ],
+  "lib/modules/device-apc-common.ko": [
+   33188,
+   "8531cc47fb9c2e55103741681d392b84300bbe5d5232d8b64667fc06d29430df"
+  ],
+  "lib/modules/device-apc-mt6879.ko": [
+   33188,
+   "f62ea767cb9ecbf6a5e87454e88792bd58d9322698bb5c83191a17261de87067"
+  ],
+  "lib/modules/dsi-panel-mot-dummy-vdo-60hz.ko": [
+   33188,
+   "434ad272b3b4de458ef711ce4152ca68430bf7d62006f72ba8566c46352f81a1"
+  ],
+  "lib/modules/dsi-panel-mot-tianma-nt37701a-655-fhdp-dphy-cmd-144hz.ko": [
+   33188,
+   "e11856572cab68cd1834874b98c8460a97c22876cadce1dec46ffac9b9b30e90"
+  ],
+  "lib/modules/dsi-panel-mot-tianma-nt37701a-655-fhdp-dphy-cmd-rode.ko": [
+   33188,
+   "08ab407955ff8ef4e9891a7842f478f43a57aaa78b6d77fb158450faa30eb3b1"
+  ],
+  "lib/modules/emi-mpu-hook-v1.ko": [
+   33188,
+   "fe11a3b61f17a39a7a2b4819568e9726bbca1a20894cf7fce0c780d9893637d7"
+  ],
+  "lib/modules/emi-mpu-v2.ko": [
+   33188,
+   "fc2dbece57a3f6abe513732830e6d8934217d281a107b963b49fde041ee732f4"
+  ],
+  "lib/modules/emi-mpu.ko": [
+   33188,
+   "efec279cbd67f301039b3eb0a12f6d40cf47a9107821c355552d5cc215badc21"
+  ],
+  "lib/modules/emi-slb.ko": [
+   33188,
+   "a9011098922acd7bb66a5f7e02e7f2fb1d2e3873e7319949ea0db575b3527f89"
+  ],
+  "lib/modules/emi.ko": [
+   33188,
+   "8a589aca356ee9ce35b7bab9225961d047e409fcd6e0d1e54efe088f4db2e5c6"
+  ],
+  "lib/modules/extcon-mtk-usb.ko": [
+   33188,
+   "2ffa70b3e37086247d94534d4332d74fe7ec651241d769f2cdb629983197cff0"
+  ],
+  "lib/modules/extdev_io_class.ko": [
+   33188,
+   "3cff5db242f0583174982b7ef3608cb676209f557fda8259092b87e27fd97112"
+  ],
+  "lib/modules/fsa4480.ko": [
+   33188,
+   "c5eaf2037bad36aff97a3802bd0f97973f4eb9aba1d23ba5ab6cd3a60a6263ee"
+  ],
+  "lib/modules/fusb304.ko": [
+   33188,
+   "50d73d70de94faf876feb60fa298f74e7e600169d059f4faad88ab361be45865"
+  ],
+  "lib/modules/i2c-mt65xx.ko": [
+   33188,
+   "e62cf92a30b43fc941a773433a9e6fbeee6a91e314e4b554bf211bf852c5a973"
+  ],
+  "lib/modules/industrialio-triggered-buffer.ko": [
+   33188,
+   "ed1ea46630359889b497da26a017ee0b10f2f1a457aad372d3f949ff66ab07f3"
+  ],
+  "lib/modules/iommu_debug.ko": [
+   33188,
+   "518a047f93735856c4b2fe114070bc0cdac18036a16ac149523358333627ad81"
+  ],
+  "lib/modules/iommu_secure.ko": [
+   33188,
+   "ef7e29d8f5392afb826f27981fe171c893cb09d3bca39c16e5c457f23992f098"
+  ],
+  "lib/modules/iommu_test.ko": [
+   33188,
+   "20e7555cd035edfa3c8fa536f9520af8682127d39e47483deab2ede884e2392b"
+  ],
+  "lib/modules/irq-dbg.ko": [
+   33188,
+   "d7ae9570f0a26022810f8a9ed5188d5fdab275bef9aa5e5a25f9fe53d49852ae"
+  ],
+  "lib/modules/isee.ko": [
+   33188,
+   "ca842c0aa05f916fe60edce948079f7afdcfbb0b4abb7f341bd65b2c6cbc9651"
+  ],
+  "lib/modules/kfifo_buf.ko": [
+   33188,
+   "384fed54cecbfdfe19fef73ca83ad4acc92357582c3305734e851118f297ce9b"
+  ],
+  "lib/modules/leds-mtk-disp.ko": [
+   33188,
+   "25a1291dfa45855d2be45b09a6f5fccae15da678306c042d0b8ff19b266308f1"
+  ],
+  "lib/modules/leds-mtk-pwm.ko": [
+   33188,
+   "2c0ae51cb89f3a3c524f78365b4544ee638cebba7d4cbc978c995663c8760faa"
+  ],
+  "lib/modules/leds-mtk.ko": [
+   33188,
+   "bcc7c44629644e2a6b2176ed83ccac72f4563be5701e077038e2949f20d4333b"
+  ],
+  "lib/modules/load_track.ko": [
+   33188,
+   "1273e583d53b076d5dc564d24275aa86c555b678920e2f0bc870fb53a02cc6db"
+  ],
+  "lib/modules/log_store.ko": [
+   33188,
+   "dcabac4e5ea5f1b41feeee18c8ab3091f85c54d0639bd0c17b5f2932c6cbac96"
+  ],
+  "lib/modules/mac80211.ko": [
+   33188,
+   "9748472b351e75c37d9d61eeeebbdc2c39403a434846b687ca891dfec8afac40"
+  ],
+  "lib/modules/mcDrvModule.ko": [
+   33188,
+   "afa7fb966f8ce561a84624e52fee86258930d443da5f290f732fbfc3704dcf24"
+  ],
+  "lib/modules/mdp_drv_mt6879.ko": [
+   33188,
+   "ec74d270de52fa4a8e00ad47f96a89b3fe18b465fecb39b7b0a95c32ae1b8484"
+  ],
+  "lib/modules/mediatek-cpufreq-hw.ko": [
+   33188,
+   "70448e0f43bbebe18d42e1d28452ac6a3dc05a112056894a54da5488e38715ff"
+  ],
+  "lib/modules/mediatek-drm.ko": [
+   33188,
+   "c3634f4988c8129d48713ab7093169e75888f28a96cfb2718b447e9a0875d976"
+  ],
+  "lib/modules/meta.ko": [
+   33188,
+   "dd3e497ba40fea954a25c536c825d4084478060ab6c9166372b438b8efd68269"
+  ],
+  "lib/modules/mkp.ko": [
+   33188,
+   "36b2ec1219dadae4f7885f55abf777acba46d9fb5a4e554bf0507e624dbef34a"
+  ],
+  "lib/modules/mmprofile.ko": [
+   33188,
+   "9291eeaecea6a7661be711e848bca10f855faed8ec158f728dc79cfea439a991"
+  ],
+  "lib/modules/mmqos-common.ko": [
+   33188,
+   "aa241709a209b9cefb688f3cbed2afac0fa4e7fd27e6102ca17adcc656879e28"
+  ],
+  "lib/modules/mmqos-mt6879.ko": [
+   33188,
+   "80ff237b393cdc30e003139fdcef0e2528174c438789b5fe1d7d63500eb0d255"
+  ],
+  "lib/modules/modules.alias": [
+   33188,
+   "c856c3e1013b376c2fb73b245db943401749e96d89d276b20a32c1f99509daa6"
+  ],
+  "lib/modules/modules.dep": [
+   33188,
+   "afcead099eceded1e23d6987ac6e3b7297596ca72e7a5bda877294d779f06ba3"
+  ],
+  "lib/modules/modules.load": [
+   33188,
+   "22967e9ef4803436fcacaed75a915a8c601599d70e78f7d66a7042e7ec0d0d34"
+  ],
+  "lib/modules/modules.load.recovery": [
+   33188,
+   "a4a0524b7b3de29b4e74cad8be4c9ee6369116cd8a5db05c8f2d6e16d8c10e87"
+  ],
+  "lib/modules/modules.softdep": [
+   33188,
+   "165703fb2fb84642a5ceae45cb562c0a58182da87e694cb644eb7eb58496708d"
+  ],
+  "lib/modules/monitor_hang.ko": [
+   33188,
+   "1f6b4043cd43a78aca78bd62829bad550cfede6f07308987c0760377d1632cc4"
+  ],
+  "lib/modules/moto_chg_tcmd.ko": [
+   33188,
+   "70619f47e7e642339f5c14a2b41213d15b993ad5f5d057979b47f3cf95eca4f3"
+  ],
+  "lib/modules/moto_wlc_alg.ko": [
+   33188,
+   "bec2ada4e0276230a2a3c8be31301f219c07227ebea9b557366925166628e1d7"
+  ],
+  "lib/modules/mrdump.ko": [
+   33188,
+   "f9bdcf9b79a0a3a115eec002a3cd9f15d7fb7eebd56331a497485271b4a2a089"
+  ],
+  "lib/modules/mt6315-regulator.ko": [
+   33188,
+   "8d1315d53208941f97a31a38273a9ed63f32066c7339e3ef7ed5aaf1319146da"
+  ],
+  "lib/modules/mt6363-regulator.ko": [
+   33188,
+   "33a4cce2fd907f224131c2149fbccf4e841bbbf71018d5046ba6c48287502b94"
+  ],
+  "lib/modules/mt6368-regulator.ko": [
+   33188,
+   "2ac2d8fcffdcf3ad52ced0f16410d0417d12d043d217ccdb4cc907501ff00cf7"
+  ],
+  "lib/modules/mt6375-adc.ko": [
+   33188,
+   "5cbe39a28067eb11b82e9fd4716764f17c4ab1b391d7f77d7b784a61dbdf5c27"
+  ],
+  "lib/modules/mt6375-auxadc.ko": [
+   33188,
+   "08cc0aac38eca4bf24b7d44927b60a73ea9086a28b0eeb35c0aadfe4c2232030"
+  ],
+  "lib/modules/mt6375-battery.ko": [
+   33188,
+   "b473ab2e3cfe4c6ea7168adf6d5ceab559dd78dac3e61f7d491360a90be56b03"
+  ],
+  "lib/modules/mt6375-charger.ko": [
+   33188,
+   "0bb1de607ff3b9e759005ee4f75ed802cce3ca4909c28eba883501a136698af3"
+  ],
+  "lib/modules/mt6375.ko": [
+   33188,
+   "500c405e77f602e6dc337861fbd8bcff3b3a2af1f563eac3ea18344c2d8b62e1"
+  ],
+  "lib/modules/mt6685-audclk.ko": [
+   33188,
+   "25d855ae23305c5f83d3b81a0a5fad158fb8a43136853af620b3c3e59d0d6e1a"
+  ],
+  "lib/modules/mt6685-core.ko": [
+   33188,
+   "c1b4dd4c77ca1fb82bc40350983b367075d442273802cf56692d43b20d3c8d37"
+  ],
+  "lib/modules/mt6879_dcm.ko": [
+   33188,
+   "dc0b0464da5ff6ce655e7ffe982a380b8d3453198482fe1ed7182980f903d102"
+  ],
+  "lib/modules/mtk-cmdq-drv-ext.ko": [
+   33188,
+   "ed3333110409d18ae296b5aab0d90a43751a2343d046d1211f06811671cd348d"
+  ],
+  "lib/modules/mtk-cqdma.ko": [
+   33188,
+   "f6883e7c265a9152466b8b52ae7d5e5e124ae148e86f784d4eb00b142912e205"
+  ],
+  "lib/modules/mtk-dvfsrc-devfreq.ko": [
+   33188,
+   "916c1db83bfa4223ffb4331f6751c1a2bbd73888237a94dd327a5e255997151e"
+  ],
+  "lib/modules/mtk-dvfsrc-helper.ko": [
+   33188,
+   "8f25be4da652c5905be67604ffada41a9d3c437194798ed6c47c35f464a5a70e"
+  ],
+  "lib/modules/mtk-dvfsrc-regulator.ko": [
+   33188,
+   "f62e358c45dfaf6d1af6989d3f45cc1ac7fe783e96944c8bfdf34edb8a6dc29c"
+  ],
+  "lib/modules/mtk-dvfsrc.ko": [
+   33188,
+   "7f1edcce33d26a0a5c1afa3155218d56e180052d6235a12386c158ae87ae5045"
+  ],
+  "lib/modules/mtk-emi.ko": [
+   33188,
+   "b27bf56956c91c0fd4fa0e2c8d9c2d0e0160399bdaccbbee293f517b12e593bf"
+  ],
+  "lib/modules/mtk-icc-core.ko": [
+   33188,
+   "864102034f917c5f5183c33a60e05f06e64a13bd37b770e9c12d9629e50edce0"
+  ],
+  "lib/modules/mtk-kpd.ko": [
+   33188,
+   "42dfbf6bfc59e952af0257463d90bdaba61e48ddcaa543b871d08a5494f1f499"
+  ],
+  "lib/modules/mtk-mbox-mailbox.ko": [
+   33188,
+   "96f163c7fd0c9989a7df4f095d8025222220d6d6bb75f2cb044bf5fc9dac007d"
+  ],
+  "lib/modules/mtk-mbox.ko": [
+   33188,
+   "c365c5cc5e596689bbcf9c6657a4625e8cdad6b6ae564ff2593b696594e42bf9"
+  ],
+  "lib/modules/mtk-mmc-autok.ko": [
+   33188,
+   "eacebb771f85a9fbbeba831cc676b90172fe3b144fa5bfd465d21f3cb2462f8d"
+  ],
+  "lib/modules/mtk-mmc-dbg.ko": [
+   33188,
+   "ee03c76abed4c8051613e29f75dacbf430a3e9396c2d7e52bdbe307809a3ee75"
+  ],
+  "lib/modules/mtk-mmc.ko": [
+   33188,
+   "8cbd3419ed535b7a26414b857ba8fd8388fa9162d18ef2e28b9e621800f46d98"
+  ],
+  "lib/modules/mtk-mmdvfs-debug.ko": [
+   33188,
+   "ecad7df9f6e7a4d5f63290626bc2252e2a2ee1651896d215f70c759af1afffcf"
+  ],
+  "lib/modules/mtk-mmdvfs.ko": [
+   33188,
+   "26b2859a73de23df68cdec2da6f835933a0bb426095e11075b5d32ed3b36cb5b"
+  ],
+  "lib/modules/mtk-mminfra-debug.ko": [
+   33188,
+   "ecbea204bca6dd89bbb6401fe9b185f0f6ee35ae6f4964cf8bb03923ce2ab65d"
+  ],
+  "lib/modules/mtk-mml-mt6879.ko": [
+   33188,
+   "00aed80758d0da892341f89eb0bb8f0eb5e1e4cf24fce583fcc65844c1c2c903"
+  ],
+  "lib/modules/mtk-mml.ko": [
+   33188,
+   "99173d09496137e60ea260bc20c9329079dff34a40c1cef6942fe61b9091a9d3"
+  ],
+  "lib/modules/mtk-pm-domain-disable-unused.ko": [
+   33188,
+   "47e077aa639a44ccfbe76ff25d71e4771d6d7007e0cfdf9a286b6a0fdce065c2"
+  ],
+  "lib/modules/mtk-pmic-keys.ko": [
+   33188,
+   "c7b3ff3fdbf8959e17d89fed911b6b1bf7b1c1e87f8ea5b6e6d4f00155ebbc79"
+  ],
+  "lib/modules/mtk-pmic-wrap.ko": [
+   33188,
+   "d328672392a2fc4c2d9c5cd5aa58749b927588e84f88e2c56222c8864a73da1d"
+  ],
+  "lib/modules/mtk-scpsys-bringup.ko": [
+   33188,
+   "9ce27ee32226f6a1d06fef59db695d91b7573e21fd4c8dd485d112b7ff68f85e"
+  ],
+  "lib/modules/mtk-scpsys-mt6879.ko": [
+   33188,
+   "6589c20ff68bfdbe0a16999d5d2d401d20b307e4f5a6469d358f6632bd862ae1"
+  ],
+  "lib/modules/mtk-scpsys.ko": [
+   33188,
+   "5df6d99abec4818a932992e85348de6933bea3794bcf9066f476bb436492cf11"
+  ],
+  "lib/modules/mtk-smi-dbg.ko": [
+   33188,
+   "5f47dfba90a51bf8dd983a4cfa6e3ca44bf82449d83b9684283ea54ce18cfa58"
+  ],
+  "lib/modules/mtk-smi.ko": [
+   33188,
+   "8372c0a79d1b07e307c05494a1782105a069ff9ffb20c3fdae8c9242e668f94d"
+  ],
+  "lib/modules/mtk-socinfo.ko": [
+   33188,
+   "a614d1e88d12bfd72bf6a7a84406d65d6c630fd2037377423f63f744fc20aa77"
+  ],
+  "lib/modules/mtk-spmi-pmic-adc.ko": [
+   33188,
+   "e8d8306d63567c8aeffc3bd77d6d545220989ddca73c9de606a0406aa8226060"
+  ],
+  "lib/modules/mtk-spmi-pmic.ko": [
+   33188,
+   "954215ef6bb81a2e674a56cf0a2534a6e317701a09c36d26d789860126800c28"
+  ],
+  "lib/modules/mtk-swpm-perf-arm-pmu.ko": [
+   33188,
+   "ada4dae71a910e73f182a7ddb70db8084e64cb24751b14fde2f87dc147887298"
+  ],
+  "lib/modules/mtk-uart-apdma.ko": [
+   33188,
+   "f6ff464a8b3c527857888f27a3079f78c7eb563e85dab7f4c0224692b2e7a4d5"
+  ],
+  "lib/modules/mtk-vmm-spm.ko": [
+   33188,
+   "0fd041461bd6863ad41976e1c4b88fa5c1cbe0ea6a84c58be305db1ce43f8bc9"
+  ],
+  "lib/modules/mtk_battery_oc_throttling.ko": [
+   33188,
+   "168ca5d9b7582f5694e3ce76f4c91bb4ac7838800fe7274999c3189ece346562"
+  ],
+  "lib/modules/mtk_charger_algorithm_class.ko": [
+   33188,
+   "6bb0d218fdaa7eb18fe947d55cc5e1517201a7d41f941406bed5bdd9c3f4608a"
+  ],
+  "lib/modules/mtk_charger_framework.ko": [
+   33188,
+   "35333d62a677d2e06934cb6ff97dbcaf4b0e00e8bf8766852f4549a17b77ba25"
+  ],
+  "lib/modules/mtk_chg_type_det.ko": [
+   33188,
+   "0eab02e35de4fa86927aa9363d3fe802c6d4364d6216e56af9a3b98d911c11bc"
+  ],
+  "lib/modules/mtk_dcm.ko": [
+   33188,
+   "7e66400dda0b34b78e90e31de38cdb2c01bc8dd431181014ac9be024137eae46"
+  ],
+  "lib/modules/mtk_disp_notify.ko": [
+   33188,
+   "d9a8adaa0d7a06650c5572485369b261d7489960ab43c167795b6572632f2a3c"
+  ],
+  "lib/modules/mtk_dramc.ko": [
+   33188,
+   "e1600ded93357e609fd08efe9af6136251e20f1a2707a981bb1d0f7af2b48e32"
+  ],
+  "lib/modules/mtk_dynamic_loading_throttling.ko": [
+   33188,
+   "7db03c1c8b643b627df0affefa679d4df2adf4e8a65cc9bb223bc516c53aeec0"
+  ],
+  "lib/modules/mtk_iommu.ko": [
+   33188,
+   "454d4a4efccdb3898cf83f2c326009cf812a88e861cc7012722e39aa8a4ae027"
+  ],
+  "lib/modules/mtk_low_battery_throttling.ko": [
+   33188,
+   "4114e33e8b9ae7fa4db2e7fa815ba8a14a4d334f4f9dd4374b10dcab1f28676b"
+  ],
+  "lib/modules/mtk_mdpm.ko": [
+   33188,
+   "afa9ab680f463389ba08ae0ee1c6713e503dcf73aed1051b79d7b52de4cd61ba"
+  ],
+  "lib/modules/mtk_mm_heap.ko": [
+   33188,
+   "58d6de96d27ba935d78f36caae9a3c713fc36bfa38a135983d2686717fcd77e6"
+  ],
+  "lib/modules/mtk_panel_ext.ko": [
+   33188,
+   "6bd0900bdfa8b8997b2cfe8cbb4d271e44af226ef9e5e32581337e85e1dffc17"
+  ],
+  "lib/modules/mtk_pbm.ko": [
+   33188,
+   "04c2bdddd26f736d96abc6d7ba83bc39551f8cfb43a545634c0c2373aec6febf"
+  ],
+  "lib/modules/mtk_pd_adapter.ko": [
+   33188,
+   "413652f4524f1aef1bdc4b9eb00d349b7a6bce3231a6d81728e73a4203e53ae9"
+  ],
+  "lib/modules/mtk_pd_charging.ko": [
+   33188,
+   "13c6669d7665c1ad9e11f77c0d48be6ba40d4c562c063eb40332638210094b86"
+  ],
+  "lib/modules/mtk_pep.ko": [
+   33188,
+   "8d69d698e978bcab14f085a20b75dd8b95c14e1cfccf8a04aadafdbd2b3c0599"
+  ],
+  "lib/modules/mtk_pep20.ko": [
+   33188,
+   "6a7ef1c4bffae4afa60922d16f1770f8f276a212030b1dd47ebf6eff002ab770"
+  ],
+  "lib/modules/mtk_pep40.ko": [
+   33188,
+   "0d33afd533bec5cea7105105486bb3beeebca4ed44709c2164635ffba41311f6"
+  ],
+  "lib/modules/mtk_pep50.ko": [
+   33188,
+   "47281123505443092bcb0f069f4b8dcf8d7593a7b599b0a7cd1b48ad1ae488c1"
+  ],
+  "lib/modules/mtk_printk_ctrl.ko": [
+   33188,
+   "15aeabf58a0d101ca232d6b8ea21b21a8b8e64a6bdf09b863d5f8a3498a1193c"
+  ],
+  "lib/modules/mtk_rpmsg_mbox.ko": [
+   33188,
+   "2e2bfed1ab134405c695b0c1c2551b28c3a1a944cbfec62528afe5ca6198e41b"
+  ],
+  "lib/modules/mtk_slbc.ko": [
+   33188,
+   "f8f51951fa5dec2f1d86c79e8eeef18a17cc42b2c6e10bf53e881864ef826101"
+  ],
+  "lib/modules/mtk_sync.ko": [
+   33188,
+   "2a51a056998a2c50f79601ee2f632ed07a8d3eab242f83cba1872383f6f30a9b"
+  ],
+  "lib/modules/mtk_tinysys_ipi.ko": [
+   33188,
+   "0bf1a6af0b213edafe9464efacc54f30476cada67471f3a234202000f540038c"
+  ],
+  "lib/modules/mtk_wdt.ko": [
+   33188,
+   "6fe5dc30f9f20dee953ef2455de3a64b095286c12112c4104ffcd5081723f5f7"
+  ],
+  "lib/modules/mtu3.ko": [
+   33188,
+   "379ec955c4fad6ae122261f6d2cdeb35ff9964cdbe093c46e893923aacc1459c"
+  ],
+  "lib/modules/mux_switch.ko": [
+   33188,
+   "a6eb57947f9617dc43edc6655830935820ef105b8e1001fca879f2087ab47644"
+  ],
+  "lib/modules/nvmem_mtk-devinfo.ko": [
+   33188,
+   "5996467a44c9024219f7e1c814348bfa64780685830eecf6a6fdff1d838da16a"
+  ],
+  "lib/modules/pd-chk-mt6879.ko": [
+   33188,
+   "e65be7eaf99144f2b07ef9e4ec016fc49feee4407e69e9aeccc9e79b8f75a7c7"
+  ],
+  "lib/modules/pd_dbg_info.ko": [
+   33188,
+   "7d1063fb4ff3a4ecb6a0ce8b6b77c69e3b1163af738ba8502cee8fb8e477718c"
+  ],
+  "lib/modules/phy-mtk-tphy.ko": [
+   33188,
+   "b26b74c2c855d3413f74a4c7c549db81c9493b0e800308d882c15f2e3c604c49"
+  ],
+  "lib/modules/phy-mtk-ufs.ko": [
+   33188,
+   "6ce6e3fa02d0a1e324c50d23042697be0ac77f765f25e5684860414351ac583e"
+  ],
+  "lib/modules/pidmap.ko": [
+   33188,
+   "8a6da009f3464eb0af0a2976b71ebeb916b239a98868edae2319390eacc2e663"
+  ],
+  "lib/modules/pinctrl-mt6879.ko": [
+   33188,
+   "941d69af09accc7dee6e2f55053d20e45198ce20508c8e1a0d5f9a75d5083a29"
+  ],
+  "lib/modules/pinctrl-mtk-common-v2_debug.ko": [
+   33188,
+   "77b9e58d7f5bd5c7835539e387281e1ac8c3c5450a4bc38edcfe9ac5b69ecb10"
+  ],
+  "lib/modules/pinctrl-mtk-v2.ko": [
+   33188,
+   "2e91ec3e29d7c366a7dbf3957cb34cdf6ceeb2d5c6bd164c72f6cd0d6471eb12"
+  ],
+  "lib/modules/pmic_lbat_service.ko": [
+   33188,
+   "e78fefde3b1d2694dc13b94c8567a2db4b442567fc149f034f6162138e690e57"
+  ],
+  "lib/modules/ps5169.ko": [
+   33188,
+   "1de4c6c4ebd4c25d5d9100bef3b850485a2b6d31914e7486bbefa2c52e2fafb2"
+  ],
+  "lib/modules/pwm-mtk-disp.ko": [
+   33188,
+   "6a8dea22c1bf3a43bef33af1965f9823c1b194735e624fd3aea0523599a31c9f"
+  ],
+  "lib/modules/reboot-mode.ko": [
+   33188,
+   "93ba3e229dd201ba6a3d5586fb3dccc6402efb4b3c890d0d80075e83715b86c8"
+  ],
+  "lib/modules/regmap-spmi.ko": [
+   33188,
+   "fb780147cbfd3102a72d78a4433af35aea146b5526de424dde33a985f1ba5fb2"
+  ],
+  "lib/modules/regulator-vibrator.ko": [
+   33188,
+   "50451e518f7f9726f753cc7c24c9fd8d9eed904cbf2da196c3015e8609b21804"
+  ],
+  "lib/modules/reset-ti-syscon.ko": [
+   33188,
+   "b4ef22c9f23d51d33a54253c1bef3b743af8eddf9026536a5c2b7a345c47f206"
+  ],
+  "lib/modules/rpmb-mtk.ko": [
+   33188,
+   "77d7034ed66f82de81e9bc1b081165ee3460576b81ecfd7d310824b5d4cb7fe0"
+  ],
+  "lib/modules/rpmb.ko": [
+   33188,
+   "ab6a91d59b5d39598b3da70267a30e1bc1962d5ddee5bee0d0cea8e42d8e738d"
+  ],
+  "lib/modules/rt5133-regulator.ko": [
+   33188,
+   "972bce743f059397268d3b9e7048df19d30ea56976f20f94c5a81f0083855d9e"
+  ],
+  "lib/modules/rt6160-regulator.ko": [
+   33188,
+   "5346c514d2aa165c5e9116bce833a5931d6365c9938f2d33572d5a8d58c64bce"
+  ],
+  "lib/modules/rt_pd_manager.ko": [
+   33188,
+   "25449377162309ba37481da2cf5bec75230e1de4dd0f9a4b9a62669f3e01eb53"
+  ],
+  "lib/modules/rtc-mt6685.ko": [
+   33188,
+   "e05fd4686a95071c7d6f5cbcc36fc9182b0be13c9a71a1ddfe10d1cd9b3be043"
+  ],
+  "lib/modules/sec-rng.ko": [
+   33188,
+   "cc94988527cee24d2add4655b87821404a84671ab6576ce55a861c6b0590afd0"
+  ],
+  "lib/modules/sec.ko": [
+   33188,
+   "5ac26fb0ab5f373191138b39af1934791caceacafd7b850cc6eeccb4f9192b62"
+  ],
+  "lib/modules/spi-mt65xx.ko": [
+   33188,
+   "0e63a07bd0d7b36f9bc519ed593798b14f815e92cc14679ce85b5e47b651f85d"
+  ],
+  "lib/modules/spmi-mtk-pmif.ko": [
+   33188,
+   "4912767e49356730d2557ac7ab31d7c21382f601a64002b6d2a2a3d11da9e7da"
+  ],
+  "lib/modules/syscon-reboot-mode.ko": [
+   33188,
+   "d7960d630fd482c6798330701395c7ca0c77f90863f005db3de27e1a025dbfe9"
+  ],
+  "lib/modules/system_heap.ko": [
+   33188,
+   "99823f207fde566018cde77b29c7e2b94067181408cb33c1d6fc7d4c65088752"
+  ],
+  "lib/modules/tcpc_class.ko": [
+   33188,
+   "a7c39619da425e3717bf16b3a01e5d3d53ca48dc76ce4dc3047a8b6bf5e96eb6"
+  ],
+  "lib/modules/tcpc_mt6375.ko": [
+   33188,
+   "0e3b3a864b4240efba4605de9140a98f09f3c15e5a0265b55c202ac3e86607ba"
+  ],
+  "lib/modules/tcpci_late_sync.ko": [
+   33188,
+   "eddf06e41a37ba451a4fb098b4e1e35bfeaa5126595b62f2ad00dcc3a3545c92"
+  ],
+  "lib/modules/teeperf.ko": [
+   33188,
+   "10b287f8f51e25c986a2f71854ec1b344ac859832656a520e659efacd3086f03"
+  ],
+  "lib/modules/tinysys-scmi.ko": [
+   33188,
+   "3d9f67ce323a8d6aa23f3a1aeaee2e0509a7dbe63e039de2050ff38e35d0a549"
+  ],
+  "lib/modules/tui-common.ko": [
+   33188,
+   "5a03705f2c181a613fdd102f57991cdc6fe9f99fc9c6fd25cebd157b408e1a13"
+  ],
+  "lib/modules/ufs-mediatek-dbg.ko": [
+   33188,
+   "2a743495fb2ac750eaf1ce831f82aaf7b6b2f2c9b8c5106d1ee899d72fc19cb1"
+  ],
+  "lib/modules/ufs-mediatek-mod.ko": [
+   33188,
+   "432b659f09d658f95b40d3555a464064f334a43b01490d37d354573784a5c00d"
+  ],
+  "lib/modules/uload_ind.ko": [
+   33188,
+   "50027dcd7b62bc7ede3b93b703f9c97b1ad2aa080a7d49524874cdae0b322be3"
+  ],
+  "lib/modules/usb_boost.ko": [
+   33188,
+   "0a9bda8dcbe482ee673509104e8a1ca8d80108519d7787ac9fd5847d72989261"
+  ],
+  "lib/modules/vcp_status.ko": [
+   33188,
+   "10e48ed47b4f30b164e0dc9a45b729f96a5fd1ed5d75576e87e38b62b389dc54"
+  ],
+  "lib/modules/wl2864c-regulator.ko": [
+   33188,
+   "408cc123585d7f81d33e057edf8cac74e8e45b4c899bb84fc4c9bcb81ff00814"
+  ],
+  "lib/modules/xhci-mtk-hcd.ko": [
+   33188,
+   "1b760f3d3cae0a090719c0b902db191163ce52ed86b9c5183bc466832c853807"
+  ],
+  "lib/modules/zram.ko": [
+   33188,
+   "10537a52ef598c30f57da6fdd6b47b3a09fa7fdc14358202a8e8399d957ca0a6"
+  ],
+  "lib/modules/zsmalloc.ko": [
+   33188,
+   "a3d750c3e974b3a8da3c0f0e45540accbfba2b7189d8778f8f6cbb645d821e0f"
+  ]
+ }
+}

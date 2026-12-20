@@ -1,0 +1,13 @@
+# Stock fstab.mt6879 without the AVB flags and without the many raw entries
+# whose names (tee1, scp1, lk2 ...) do not exist in tesla's partition table.
+system                          /system                 ext4    ro                                                              wait,slotselect,logical
+system_ext                      /system_ext             ext4    ro                                                              wait,slotselect,logical
+product                         /product                ext4    ro                                                              wait,slotselect,logical
+vendor                          /vendor                 ext4    ro                                                              wait,slotselect,logical
+/dev/block/by-name/metadata     /metadata               ext4    noatime,nosuid,nodev,discard                                    wait,check
+/dev/block/by-name/userdata     /data                   f2fs    noatime,nosuid,nodev,discard,noflush_merge,fsync_mode=nobarrier,reserve_root=134217,resgid=1065,inlinecrypt  wait,check,formattable,quota,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,metadata_encryption=aes-256-xts:wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,fsverity
+/dev/block/by-name/misc         /misc                   emmc    defaults                                                        defaults
+
+# USB OTG is matched by controller, never by node name: on this UFS phone
+# /dev/block/sda and sdb are the boot LUNs that hold the preloader.
+/devices/platform/soc/11201000.usb0/11200000.xhci*      auto    auto    defaults                                                voldmanaged=usbotg:auto

@@ -1,0 +1,17 @@
+# mount point   fs      device                                  flags
+/boot           emmc    /dev/block/by-name/boot                 flags=display="Boot";slotselect;backup=1;flashimg=1
+/vendor_boot    emmc    /dev/block/by-name/vendor_boot          flags=display="Vendor Boot (recovery)";slotselect;backup=1;flashimg=1
+/dtbo           emmc    /dev/block/by-name/dtbo                 flags=display="DTBO";slotselect;backup=1;flashimg=1
+/vbmeta         emmc    /dev/block/by-name/vbmeta               flags=display="VBMeta";slotselect;backup=1;flashimg=1
+/vbmeta_system  emmc    /dev/block/by-name/vbmeta_system        flags=display="VBMeta System";slotselect;backup=1;flashimg=1
+/logo           emmc    /dev/block/by-name/logo                 flags=display="Logo";slotselect;backup=1;flashimg=1
+
+# Device identity and calibration (IMEI, MAC, keys). Back these up once.
+/nvram          emmc    /dev/block/by-name/nvram                flags=display="NVRAM";backup=1
+/nvdata_image   emmc    /dev/block/by-name/nvdata               flags=display="NVDATA";backup=1
+/nvcfg_image    emmc    /dev/block/by-name/nvcfg                flags=display="NVCFG";backup=1
+/protect_f      emmc    /dev/block/by-name/protect1             flags=display="Protect F";backup=1
+/protect_s      emmc    /dev/block/by-name/protect2             flags=display="Protect S";backup=1
+/proinfo        emmc    /dev/block/by-name/proinfo              flags=display="Product Info";backup=1
+/persist_image  emmc    /dev/block/by-name/persist              flags=display="Persist";backup=1
+/prodpersist    emmc    /dev/block/by-name/prodpersist          flags=display="Product Persist";backup=1

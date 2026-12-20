@@ -1,0 +1,79 @@
+name: Build PBRP
+
+on:
+  schedule:
+    - cron: '23 3 * * *'   # every day, 03:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**', 'tools/emulator/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Make room
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache
+          sudo docker image prune -af >/dev/null
+          # The sources and build output need about 50 GB. Use the larger disk.
+          big=/
+          [ "$(df --output=avail /mnt | tail -1)" -gt "$(df --output=avail / | tail -1)" ] && big=/mnt
+          sudo mkdir -p "$big/pbrp"
+          echo "PB_DIR=$(realpath "$big/pbrp")" >> "$GITHUB_ENV"
+          df -h / /mnt; free -g; nproc
+
+      # The 12.1 sources need Ubuntu 22.04, which GitHub stops offering in 2027.
+      - name: Start an Ubuntu 22.04 container
+        run: |
+          docker run -d --name pb -v "$PWD:/tree" -v "$PB_DIR:/src" -e PB_SRC=/src -w /tree ubuntu:22.04 sleep infinity
+          docker exec pb tools/build.sh setup
+
+      - name: Get the latest PBRP sources
+        run: docker exec pb tools/build.sh sync
+
+      - name: Record which sources were used
+        run: |
+          mkdir -p out
+          docker exec -w /src pb repo manifest -r -o /tree/out/sources.xml
+          {
+            echo "| Source | Commit | Date | Last change |"
+            echo "|---|---|---|---|"
+            for p in .repo/manifests bootable/recovery vendor/pb; do
+              docker exec -w "/src/$p" pb git log -1 --date=short --format="| $p | %h | %cd | %s |"
+            done
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Build
+        run: docker exec pb tools/build.sh build
+
+      - name: Check the image
+        run: |
+          docker exec pb python3 tools/verify_image.py out/PBRP-tesla-vendor_boot.img
+          cd out
+          sha256sum PBRP-tesla-vendor_boot.img | sudo tee SHA256SUMS
+          { echo; echo '```'; cat SHA256SUMS; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: PBRP-tesla-vendor_boot
+          path: |
+            out/PBRP-tesla-vendor_boot.img
+            out/SHA256SUMS
+            out/sources.xml
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Show disk use
+        if: always()
+        run: df -h / /mnt

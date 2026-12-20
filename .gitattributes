@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bat eol=crlf
+*.ko binary
+*.so binary
+*.bin binary
+*.img binary
+*.tlbin binary
+*.drbin binary
+*.tabin binary

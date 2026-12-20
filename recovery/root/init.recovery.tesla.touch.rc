@@ -1,0 +1,8 @@
+# Stock recovery has no touch; Android loads these from /vendor. They are kept
+# out of modules.load.recovery on purpose: a module that fails there is fatal
+# in first-stage init, a failure here only costs touch, vibration or the
+# CPU temperature reading.
+on fs
+    exec u:r:recovery:s0 root root -- /system/bin/modprobe -a -d /lib/modules sensors_class mmi_relay touchscreen_mmi goodix_brl_mmi
+    exec u:r:recovery:s0 root root -- /system/bin/modprobe -a -d /lib/modules aw86715
+    exec u:r:recovery:s0 root root -- /system/bin/modprobe -a -d /lib/modules soc_temp_lvts
