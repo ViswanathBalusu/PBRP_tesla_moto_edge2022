@@ -31,13 +31,13 @@ slot switching and fastbootd are tested in the emulator only.
 ## Daily builds
 
 GitHub Actions builds the image every day from the latest PBRP `android-12.1`
-sources. Open the newest green run under
-[Actions](https://github.com/ViswanathBalusu/PBRP_tesla_moto_edge2022/actions/workflows/build.yml)
-and download `PBRP-tesla-vendor_boot` (needs a GitHub login, kept for 30 days).
-`sources.xml` in it lists the exact commits, `SHA256SUMS` the checksum.
+sources. When the sources have changed, the result is published under
+[Releases](https://github.com/ViswanathBalusu/PBRP_tesla_moto_edge2022/releases).
+`sources.xml` there lists the exact commits, `SHA256SUMS` the checksum.
 
-Every build has passed `verify_image.py`, but **no daily build has been started
-on a phone**. Only the images in the [test log](docs/test-log.md) have.
+Every release has passed `verify_image.py`, but **no automatic build has been
+started on a phone**, so they are marked as pre-releases. The images that have
+been are in the [test log](docs/test-log.md).
 
 GitHub stops scheduled builds after 60 days without a commit; they can be turned
 on again on the Actions page.

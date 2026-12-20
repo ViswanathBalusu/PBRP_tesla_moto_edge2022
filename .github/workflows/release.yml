@@ -1,0 +1,75 @@
+name: Release
+
+# Publishes the image of every successful build of main. It has its own
+# workflow so that the build itself needs no write access to the repository.
+on:
+  workflow_run:
+    workflows: [Build PBRP]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: ID of a successful "Build PBRP" run
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: release
+
+jobs:
+  release:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN_ID: ${{ inputs.run_id || github.event.workflow_run.id }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Get the image
+        run: |
+          gh run view "$RUN_ID" --json workflowName,conclusion,headBranch,headSha,number,createdAt > run.json
+          jq -e '.workflowName == "Build PBRP" and .conclusion == "success" and .headBranch == "main"' run.json
+          gh run download "$RUN_ID" -n PBRP-tesla-vendor_boot -D image
+          cd image && sha256sum -c SHA256SUMS
+
+      - name: Release it, unless nothing has changed
+        run: |
+          sha=$(jq -r .headSha run.json)
+          day=$(jq -r '.createdAt[0:10]' run.json)
+          tag="$(echo "$day" | tr -d -)-$(jq -r .number run.json)"
+          last=$(gh release list --limit 1 --json tagName --jq '.[].tagName')
+          if [ -n "$last" ]; then
+            gh release download "$last" -p sources.xml -D last
+            if cmp -s last/sources.xml image/sources.xml &&
+               git diff --quiet "$last" "$sha" -- . ':!*.md' ':!docs' ':!.github' ':!tools/emulator'; then
+              echo "Same sources as release $last, nothing to release." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+          cat > notes.md <<EOF
+          Pitch Black Recovery for the Motorola Edge 2022 (tesla, XT2205), built from the latest PBRP \`android-12.1\` sources on $day.
+
+          **This build passed the automatic image checks but has not been started on a phone.** The images that have are in the [test log](https://github.com/$GH_REPO/blob/main/docs/test-log.md).
+
+          - Only for firmware **V1STS35H.71-19-14** with an unlocked bootloader.
+          - The image replaces \`vendor_boot\`, which Android also needs to start. Keep the stock \`vendor_boot.img\` ready to flash back.
+          - Read [how to flash](https://github.com/$GH_REPO#flash) first.
+
+          \`\`\`
+          $(cat image/SHA256SUMS)
+          \`\`\`
+
+          \`sources.xml\` lists the exact PBRP commits. [Build log](https://github.com/$GH_REPO/actions/runs/$RUN_ID)
+          EOF
+          gh release create "$tag" --target "$sha" --prerelease --title "PBRP for tesla, $day" --notes-file notes.md \
+            image/PBRP-tesla-vendor_boot.img image/SHA256SUMS image/sources.xml
+          echo "Released $tag" | tee -a "$GITHUB_STEP_SUMMARY"
